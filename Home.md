@@ -1,3 +1,3 @@
-DomainDictionaryを見つけていただいてありがとうございます。
+DomainDictionaryを見つけていただいてありがとうございます！😃
 
 導入手順などを各Wikiページからご確認いただけます。
